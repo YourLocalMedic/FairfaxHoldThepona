@@ -1,0 +1,25 @@
+{
+    "spec": 1,
+    "name": "FairfaxHax",
+    "previewText": "󱥬󱤀󱤑‍󱥔 toki a jan pona 󱦚󱥞󱤘󱤮󱤉󱥁󱦛󱤡󱤖󱤧󱥔　sina ken lukin e ni la, ale li pona",
+    "main": {
+        "ABCGintoNord-ExtraBold": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggsans-Bold": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggsans-BoldItalic": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggsans-ExtraBold": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggsans-ExtraBoldItalic": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggsans-Medium": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggsans-MediumItalic": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggsans-Normal": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggsans-NormalItalic": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggsans-Semibold": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggsans-SemiboldItalic": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "NotoSans-Bold": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "NotoSans-ExtraBold": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "NotoSans-Medium": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "NotoSans-Normal": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "NotoSans-NormalItalic": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "NotoSans-Semibold": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1",
+        "ggmono-Normal": "https://github.com/YourLocalMedic/FairfaxHoldThepona/raw/main/FairfaxHaxHD.ttf?raw=1"
+    }
+}
